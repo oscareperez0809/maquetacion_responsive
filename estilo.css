@@ -1,0 +1,110 @@
+/* restablecer márgenes y paddings */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* cuerpo de la página */
+body {
+    font-family: Helvetica;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333;
+}
+
+/* ancho máximo centrado */
+.ancho {
+  max-width: 1200px;
+  margin: auto;
+  border: 1px solid red;
+}
+.margen{
+    padding: 20px;
+}
+.centrar{
+    text-align: center;
+}
+.contenedor_info{
+  border: 5px solid orange;
+  display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: stretch;
+}
+.contenedor_websites{
+  border: 2px solid blue;
+  width: 450px;
+}
+.contenedor_websites h1{
+  font-size: 30px;
+  line-height: 35px;
+  padding-left: 10px;
+}
+.contenedor_websites p{
+  font-size: 15px;
+  line-height: 25px;
+  padding-left: 10px;
+}
+
+.contenedor_caracteristicas{
+  border: 2px solid green;
+  width: 550px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+.contenedor_caracteristicas article{
+  border: 5px solid rgb(0, 0, 0);
+  padding: 20px;
+  width: 45%;
+}
+.contenedor_caracteristicas h3{
+  padding: 20px 0px;
+}
+.contenedor_caracteristicas i{
+  font-size: 40px;
+  color: red;
+}
+.rojo{
+  color: red;
+}
+.btn_negro{
+  padding: 10px 30px;
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+ display: inline-block;   /*siempre en los botones poner inline-block */
+  font-size: 14px;
+  margin-left: 10px;
+}
+/* tablet */
+@media(max-width: 768px){
+  .contenedor_info{
+flex-direction: column;
+justify-content: space-between;
+align-items: center;
+gap: 50px;
+  }
+  .contenedor_websites{
+    width: 100%;
+  }
+}
+/* movil */
+@media(max-width: 800px){
+.contenedor_caracteristicas{
+  width: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+.contenedor_caracteristicas article{
+  padding: 20px;
+  width: 100%;
+}
+}
